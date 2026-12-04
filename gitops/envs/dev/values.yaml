@@ -4,3 +4,4 @@ replicaCount: 2
 httpRoute:
   hostnames:
     - demo-app-dev.localhost
+
